@@ -14,6 +14,11 @@
     "noEmit": true,
     "jsx": "react-jsx",
 
+    /* Path aliases */
+    "paths": {
+      "@components/*": ["./components/*"]
+    },
+
     /* Linting */
     "strict": true,
     "noUnusedLocals": true,

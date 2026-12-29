@@ -29,3 +29,11 @@ export default ProductWidget
 ```
 
 This inserts a widget with the text “Product Widget” at the end of a product’s details page.
+
+## Path Aliases
+
+Define path aliases for admin code in `src/admin/tsconfig.json`, not in the root `tsconfig.json`, which excludes `src/admin`. The `@components/*` alias is already set up and points to `src/admin/components`:
+
+```tsx
+import { Label } from "@components/label"
+```
